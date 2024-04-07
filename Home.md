@@ -1,1 +1,1 @@
-Welcome to the CrossZGB wiki!
+Welcome to the ZGB Project Wiki

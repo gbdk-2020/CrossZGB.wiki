@@ -8,7 +8,7 @@ Before you start coding anything it is important that you understand what States
 	 * ***Update***: called one per frame
 	 * ***Destroy***: called before deleting and Sprite
 
- every Sprite has a [struct](https://github.com/Zal0/ZGB/blob/master/common/include/Sprite.h) associated with it that contains its current data. This struct can be accesed using the **THIS** variable inside any of its functions and contains the next variables:
+ every Sprite has a [struct](https://github.com/gbdk-2020/CrossZGB/blob/master/common/include/Sprite.h) associated with it that contains its current data. This struct can be accesed using the **THIS** variable inside any of its functions and contains the next variables:
   * ***anim_data***: a pointer to an UINT8 array containing a list of frames for the current animation. The first element must be the number of frames
   * ***x, y***: current world position of the Sprite
   * ***flags***: right now only used for sprite mirroring, setting it to OAM_VERTICAL_FLAG will mirror the Sprite and setting it to 0 will leave it as it is

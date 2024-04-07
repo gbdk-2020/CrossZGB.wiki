@@ -3,7 +3,7 @@ Time to add a little bit of action to our game by adding an enemy.
 
 * Open the **Game Boy Tile Designer** and create a new **16x16** Sprite for our enemy (View->Tile Size->16x16). This is what I came up with:
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/5-enemy.PNG)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/5-enemy.PNG)
 
  Save the file into the res/sprites folder as enemy.gbr
 
@@ -38,7 +38,7 @@ void START() {
 ```
   * If you build the game now you'll see your player and the new enemy. It does nothing and there aren't any collisions yet
  
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/bgb00007.bmp)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/bgb00007.bmp)
 
 * Write the next code on **SpriteEnemy.c**
 ```C

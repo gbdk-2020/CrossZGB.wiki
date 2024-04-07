@@ -43,7 +43,7 @@ To keep it short: the console has four channels, which means that you can have u
 - **Channel three is the wave channel**, that can play a variety (user defined) of waveforms as an oscillator. Due to the limited system that mod2gbt offers, there's a limited set of pre-defined waveforms. It does not have volume envelope.
 - **Channel four is the noise channel**, that can play a variety of noise colors. It's often used for percussion and sound effects.
 
-![](https://github.com/Zal0/ZGB/blob/master/doc%20files/mod1.JPG)
+![](https://github.com/gbdk-2020/CrossZGB/blob/master/doc%20files/mod1.JPG)
 
 Open your template file in OpenMPT. You'll see there are four main tabs:
 - **General**: you won't need to change anything here (you can write the title of the track!)
@@ -62,7 +62,7 @@ Every note written should define: the **pitch** itself, what **sample** it trigg
 
 Examine the template mod file and the different patterns (clicking in the pattern order or pressing +/-). Play it and try changing some parameters and notes here and there to experiment by yourself. If you want to begin a tune from scratch, use this option: Edit/Cleanup and check the boxes as following.
 
-![](https://github.com/Zal0/ZGB/blob/master/doc%20files/mod2.JPG)
+![](https://github.com/gbdk-2020/CrossZGB/blob/master/doc%20files/mod2.JPG)
 
 You can start writing notes in the columns using your QWERTY keyboard. Use the letter keys to input different pitches and use the arrow keys to scroll through the pattern. You can select, copy, cut and paste using your mouse and shortcuts as in any text editor.
 

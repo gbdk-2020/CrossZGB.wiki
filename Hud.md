@@ -33,10 +33,10 @@ void UPDATE() {
 Our users will be thankfull now but there is still something missing. It's hard to know how much life does the player still have at some point. We can easily create a HUD at the bottom of the screen with a new gbm and gbr files. 
 
 First create **hud_tiles.gbr** file with the different tiles (an empty one, a hearth and an empty hearth) like this
-![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/develop/doc%20files/hud_tiles.png)
+![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/develop/doc%20files/hud_tiles.png)
 
 And then you can compose **hud.gbm** for the HUD like this
-![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/develop/doc%20files/hud_map.png)
+![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/develop/doc%20files/hud_map.png)
 
 To load this HUD into the game you need to import the map and call INIT_HUD on StateGame.c
 ```C
@@ -85,5 +85,5 @@ void UPDATE() {
 
 Our hud will look like this 
 
-![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/develop/doc%20files/hud_ingame.png)
+![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/develop/doc%20files/hud_ingame.png)
 

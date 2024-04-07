@@ -4,7 +4,7 @@ Try to build it by launching **build.bat** or loading the project into Visual St
 
 If everything goes ok **BGB** will be automatically launched after the build and you should see something like this
 
-![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/bgb00006.bmp)
+![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/bgb00006.bmp)
 
 The template contains the minimum files required for making a build:
 

@@ -34,7 +34,7 @@ void UPDATE() {
 ```
 There is still a small issue that can be fixed. Unless you did a square your Sprite might be stopping before touching the collidable tile
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/3-bad%20collision.PNG) 
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/3-bad%20collision.PNG) 
  
  this can be fixed by adjusting the **collider** of the Sprite. In order to do this you need to open the meta file created for this sprite in res/sprites/player.gbr.meta with a text editor. By default you will see something like this:
  ```

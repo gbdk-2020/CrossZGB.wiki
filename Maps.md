@@ -2,11 +2,11 @@ Let's now focus on the creation of our game level.
 
 - Open the file **res/map.bgm** with the **Game Boy Map Builder** and create your stage. This is how mine looks like
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/6-map.PNG)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/6-map.PNG)
 
  Save (don't export!) and make a build. If you are unlucky something like this will happen
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/bgb00008.bmp)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/bgb00008.bmp)
 
  The enemy has been spawned in the middle of a wall
 
@@ -33,18 +33,18 @@ UINT8 GetTileReplacement(UINT8* tile_ptr, UINT8* tile) {
 
 - Open the **tiles.bgr** with the **Game Boy Tile Designer** and go to View->Tile Count and set that to 255. Now **edit the tile 254** that corresponds to the sprite of type 1 (SPRITE_ENEMY) and create a thumbnail of the enemy
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/7-thumb.PNG)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/7-thumb.PNG)
 
  Save it.
 
 - Open the **res/map.bgm** again and scroll down the list of tiles. You should see the thumbnail on the tile 254. Put it on some places of your map
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/8-mapenemies.PNG)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/8-mapenemies.PNG)
 
  Export and Save. 
 
 - Build the program now and you should see enemies spawned on those places instead of the thumbnail
 
- ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/bgb00009.bmp)
+ ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/bgb00009.bmp)
 
  You will also see that the Sprite we were spawning by code is still there so make sure you delete the line we wrote to spawn it

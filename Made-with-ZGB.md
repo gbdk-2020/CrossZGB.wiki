@@ -6,6 +6,7 @@ Games may be ported from Classic ZGB to CrossZGB without too much work. An effor
 
 
 ## **Games by [Zal0](https://github.com/Zal0) Ported from Classic ZGB**
+Some of these Games may be a useful reference to see how a project was ported from Classic ZGB to CrossZGB.
 
 |![](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/showcase/kaijufeeder.png)                                                        |![](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/showcase/superprincess.png)                                                      |![](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/showcase/sushinights.png)                                         |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------:| :-----------------------------------------------------------------------------------------------------------------------:          |

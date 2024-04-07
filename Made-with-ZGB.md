@@ -1,3 +1,12 @@
+# Classic ZGB Gallery
+Visit the gallery for Classic ZGB to see the many games made with it.
+https://github.com/Zal0/ZGB/wiki/Made-with-ZGB
+
+Games may be ported to CrossZGB from Classic ZGB without too much work. An effort has been made to keep it as compatible as possible.
+
+
+# **Games Ported from Classic ZGB**
+
 # **1st Party Games**
 Games developed and maintained by me, always up to date with the latest changes in the engine
 

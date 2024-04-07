@@ -30,7 +30,7 @@ void UPDATE() {
 }
 ```
 
-Our users will be thankfull now but there is still something missing. It's hard to know how much life does the player still have at some point. We can easily create a HUD at the bottom of the screen with a new gbm and gbr files. 
+Our users will be thankful now but there is still something missing. It's hard to know how much life does the player still have at some point. We can easily create a HUD at the bottom of the screen with a new gbm and gbr files. 
 
 First create **hud_tiles.gbr** file with the different tiles (an empty one, a hearth and an empty hearth) like this
 ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/develop/doc%20files/hud_tiles.png)

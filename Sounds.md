@@ -5,7 +5,7 @@ If you want to add sound to your game I recommend downloading the fixed version 
 
 Pressing A + select will output the current register values, then you just need to call PlayFx with the values you see there. 
 
-If you don't have music on your game then you need to init register 5 (take a look [here](http://gbdev.gg8.se/wiki/articles/Sound_tutorial)). Usually adding the next lines at the end of your mehod Start_STATE_GAME in StateGame.c will work for you
+If you don't have music on your game then you need to init register 5 (take a look [here](http://gbdev.gg8.se/wiki/articles/Sound_tutorial)). Usually adding the next lines at the end of your method Start_STATE_GAME in StateGame.c will work for you
 ```C
 void START() {
 	...

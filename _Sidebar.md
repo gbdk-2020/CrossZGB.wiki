@@ -12,4 +12,4 @@
 	 11. [Debugging](https://github.com/gbdk-2020/CrossZGB/wiki/Debugging)
 	 12. [Game Boy Color](https://github.com/gbdk-2020/CrossZGB/wiki/Game-Boy-Color)
      13. [Porting from Classic ZGB](https://github.com/gbdk-2020/CrossZGB/wiki/Porting-from-Classic-ZGB)     
-2. [Made with CrossZGB](https://github.com/gbdk-2020/CrossZGB/wiki/Made-with-ZGB)
+2. [Made with CrossZGB](https://github.com/gbdk-2020/CrossZGB/wiki/Made-with-CrossZGB)

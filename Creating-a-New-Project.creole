@@ -1,4 +1,4 @@
-Download [this template](https://github.com/Zal0/ZGB-template/archive/master.zip).
+Use the template project, located in the ./examples/!template/ subfolder of CrossZGB.
 
 Try to build it by launching **build.bat** or loading the project into Visual Studio. If you have problems compiling check the installation list again (specially make sure the ZGB_PATH env var is created)
 

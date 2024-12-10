@@ -1,8 +1,8 @@
 Use the template project, located in the ./examples/!template/ subfolder of CrossZGB.
 
-Try to build it by launching **build.bat** or loading the project into Visual Studio. If you have problems compiling check the installation list again (specially make sure the ZGB_PATH env var is created)
+Try to build it by launching **build.bat** or loading the project into Visual Studio. If you have problems compiling check the installation list again (specially make sure the ZGB_PATH and GBDK_HOME environment variables are created and contain valid paths)
 
-If everything goes ok **BGB** will be automatically launched after the build and you should see something like this
+If everything goes ok, ROM files for the platforms will be crated and you will be able to run them in your favorite emulators, for example **BGB** or **Emulicious**.
 
 ![enter image description here](https://raw.githubusercontent.com/gbdk-2020/CrossZGB/master/doc%20files/bgb00006.bmp)
 

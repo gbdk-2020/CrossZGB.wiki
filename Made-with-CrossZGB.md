@@ -1,9 +1,14 @@
+# CrossZGB games in the GBDK Showcase
+Games made with CrossZGB are now part of the GBDK Showcase.
+- https://gbdk-2020.github.io/gbdk-2020-gallery/?usesEngine=CrossZGB&sortSelector=Recently+Added
+
+The showcase filters can be set to show only games made with the engine as in the link above (or the classic ZGB engine), as well as selecting which ones are open source, written for various consoles, etc.
+
 # Classic ZGB Gallery
 Visit the gallery for Classic ZGB to see the many games made with it.<br>
 https://github.com/Zal0/ZGB/wiki/Made-with-ZGB
 
 Games may be ported from Classic ZGB to CrossZGB without too much work. An effort has been made to keep it as compatible as possible.
-
 
 ## **Games by [Zal0](https://github.com/Zal0) Ported from Classic ZGB**
 Some of these Games may be a useful reference to see how a project was ported from Classic ZGB to CrossZGB.
